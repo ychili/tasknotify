@@ -39,7 +39,7 @@ References:
 
 - [libnotify](https://gitlab.gnome.org/GNOME/libnotify)
 - [PyGObject](https://wiki.gnome.org/Projects/PyGObject)
-- [psutils](https://github.com/rrthomas/psutils)
+- [psutil](https://github.com/giampaolo/psutil)
 
 # Copyright
 
