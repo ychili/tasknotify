@@ -148,6 +148,9 @@ def cla_parser() -> argparse.ArgumentParser:
         prog=APP_NAME,
     )
     parser.add_argument(
+        "-V", "--version", action="version", version=f"%(prog)s {__version__}"
+    )
+    parser.add_argument(
         "summary",
         metavar="SUMMARY",
         default="",

@@ -1,4 +1,4 @@
-# Copyright 2025 Dylan Maltby
+# Copyright 2025-2026 Dylan Maltby
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
 # you may not use this file except in compliance with the License.
@@ -73,6 +73,13 @@ def test_notify_headless(monkeypatch: pytest.MonkeyPatch) -> None:
         "Test notification", "Hello from the test suite!", app_name=__file__
     )
     assert Notify.is_initted()
+
+
+@pytest.mark.parametrize("option", ["-h", "--help", "-V", "--version"])
+def test_main_informational_options(option: str) -> None:
+    with pytest.raises(SystemExit) as excinfo:
+        tasknotify.main([option])
+    assert excinfo.value.code == 0
 
 
 def test_main_unconditional(mock_notify: unittest.mock.Mock) -> None:
