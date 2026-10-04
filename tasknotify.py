@@ -42,7 +42,7 @@ if TYPE_CHECKING:
     from _typeshed import SupportsRead
 
 APP_NAME = "tasknotify"
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 NOTIFICATION_SIZE_LIMIT = 1024
 REQUIRED_VARIABLES = ["DISPLAY", "DBUS_SESSION_BUS_ADDRESS"]
 _VERBOSITY_LOG_LEVELS = {None: logging.WARNING, 1: logging.INFO, 2: logging.DEBUG}
