@@ -102,6 +102,7 @@ def notify(summary: str, body: str | None = None, app_name: str | None = None) -
     """Send libnotify notification."""
     # Docs for libnotify:
     # <https://gnome.pages.gitlab.gnome.org/libnotify/>
+    # <https://lazka.github.io/pgi-docs/#Notify-0.7>
     if app_name is None:
         app_name = APP_NAME
     if not Notify.init(app_name):
