@@ -38,7 +38,7 @@ References:
 # Requirements
 
 - [libnotify](https://gitlab.gnome.org/GNOME/libnotify)
-- [PyGObject](https://wiki.gnome.org/Projects/PyGObject)
+- [PyGObject](https://pygobject.gnome.org/)
 - [psutil](https://github.com/giampaolo/psutil)
 
 # Copyright
