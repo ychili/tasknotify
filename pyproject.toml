@@ -32,9 +32,12 @@ test = [
     "pytest>=6.2.5",
 ]
 
-[tool.flit.sdist]
-include = [
+[tool.flit]
+external-data.directory = "data"
+sdist.include = [
     ".gitignore",
+    "data/",
+    "tasknotify.1",
     "tests/",
     "tox.toml",
 ]
