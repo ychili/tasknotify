@@ -1,0 +1,62 @@
+.TH TASKNOTIFY "1" "2026-12-15" "tasknotify 0.1.1"
+.SH NAME
+tasknotify \- send notifications from a headless environment
+.SH SYNOPSIS
+.SY tasknotify
+.RI [ OPTIONS \~.\|.\|.\|\&]
+.I SUMMARY
+.RI [ BODY ]
+.YS
+.SY tasknotify
+.B \-h
+.SY tasknotify
+.B \-\-help
+.YS
+.SY tasknotify
+.B \-V
+.SY tasknotify
+.B \-\-version
+.YS
+.SH DESCRIPTION
+.PP
+.B tasknotify
+produces a desktop notification if significant text is read from
+standard input or if a second positional argument
+.I BODY
+is given.
+Input consisting of only whitespace characters is not considered
+significant text.
+The first positional argument
+.I SUMMARY
+is the notification's summary line.
+It can be used by \[lq]headless\[rq] processes to send notifications to
+a running notification daemon by setting the environment variables
+\f[C]DISPLAY\f[R] and \f[C]DBUS_SESSION_BUS_ADDRESS\f[R].
+.SH OPTIONS
+.TP
+\fB\-a \fIAPP_NAME\fR, \fB\-\-app-name\fR=\fIAPP_NAME
+Set the notification's application name to
+.IR APP_NAME .
+The default application name is \[oq]tasknotify\[cq].
+.TP
+\fB\-l \fIN\fR, \fB\-\-limit\fR=\fIN
+Read at most
+.I N
+characters from standard input.
+The default limit is 1024 characters.
+.TP
+\fB\-v\fR, \fB\-\-verbose
+Use \[oq]\-vv\[cq] for debug output.
+.TP
+\fB\-h\fR, \fB\-\-help
+Display help information and exit.
+.TP
+\fB\-V\fR, \fB\-\-version
+Output version information and exit.
+.SH COPYRIGHT
+.PP
+Copyright (C) 2025-2026 Dylan Maltby
+.PP
+This is free software. See the source for copying conditions.
+This software is distributed on an \[lq]AS IS\[rq] BASIS,
+WITHOUT WARRANTIES OF ANY KIND.
